@@ -18,6 +18,19 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 
+## 🧭 My journey
+
+Also known as **Zubair Shaikh** - the name on my former lyrics-writer credit and on Hostlelo's early press.
+
+- **1991 - Mumbai:** Born 8 July 1991 in Sikar, Rajasthan; moved to Mumbai at age 1. B.E. Electronics & Telecommunication, University of Mumbai, 2014, First Class. Started programming in 2010.
+- **2011-2017 - Former lyrics writer:** Former lyrics writer. Written songs for T-Series.
+- **2015-2023 - Engineer:** Nucsoft (lending/payments, ML, Go/blockchain), VS2H, Nityo Infotech, ExtremLogic, ENoah/Altais Health, SavvyMoney (US, remote). Worked on HDFC, Yes Bank, ICICI, Citi and other bank/fintech systems.
+- **1 Apr 2017 - Hostlelo:** Founded Hostlelo with ₹1,500 - affordable hosting for people who could not afford a powerful host. Shared, VPS and dedicated hosting, WordPress/cPanel/LiteSpeed. Now Hostlelo Information Technology LLC (Dubai), Hostlelo LTD (UK) and Hostlelo Digital Pvt Ltd (India).
+- **Dec 2023 - now, Dubai:** Senior Full Stack Developer at TCS, Emirates Group Skywards Loyalty Platform (30M+ members).
+- **Now - builder + researcher:** forgekit, mizan, mizan-mind, Hamnivo, sifruno, frontier-weaver, and independent Qur'anic Arabic NLP research (Q-CSMP v2).
+
+Full story with press links: [DNA India](https://www.dnaindia.com/lifestyle/report-meet-indian-technocrat-zubair-shaikh-and-founder-of-hostlelo-2894325) · [LatestLY](https://www.latestly.com/technology/meet-zubair-shaikh-the-founder-of-hostlelo-com-the-leading-hosting-provider-for-small-and-medium-industry-in-india-2398183.html) · [Interviewer PR](https://interviewerpr.com/hostlelo-by-zubair-shaikhs-brings-hosting-services-at-unbelievable-costs-and-incentives/amp/) · [jubershaikh.com](https://jubershaikh.com)
+
 ## 🆕 New - Nov-Dec 2026
 
 | Project | What it is | Status |
